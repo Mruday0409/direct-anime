@@ -1,0 +1,20 @@
+# Evidence and sources
+
+## What the examples support
+
+The comparison covered seven supplied Instagram links from seven accounts and nine additional reels from Lansen. The local study measured 17,881 decoded reference frames, including 7,749 from the seven links. Visual review used contact sheets and selected runs of adjacent frames. Sound was sampled for the seven links. The sample emphasizes action. A method observed in these reels is a candidate for testing in a new genre. The full profile and the creators’ project files were unavailable.
+
+- [Lansen’s fire and moonlight duel](https://www.instagram.com/reel/DhCpn2-vakP/) at 40.800 s has a single bright drawing between two dark ones. Frames 1223–1225 at 30 fps average approximately 9.8, 239.2 and 13.4 luma. The spatial result returns at 40.933 s. The environment gets the longer reaction.
+- [Zoro and Igris](https://www.instagram.com/reel/DhDIRRgxceZ/) at 23.000–23.750 s uses 18 changing frames at 24 fps. It is a different fight from One Piece episode 1062. [The ink duel](https://www.instagram.com/reel/DhAnefCIc8R/) at 25.875–26.458 s changes the medium around one point of focus.
+- [The snack](https://www.instagram.com/reel/DhCYCH9hj3W/), [the shopping bag](https://www.instagram.com/reel/DhDZ4nPtB7K/) and [the hands](https://www.instagram.com/reel/DhCZjVjhc4S/) are useful for object setup, a tiny sound and a gesture with a changed meaning. [Street fight](https://www.instagram.com/reel/DhC2fq1Iydq/) and [Kratos and Zeus](https://www.instagram.com/reel/DhC60ojIGIv/) show how to give a flurry spatial consequences.
+- [Lansen’s published sword prompt, mirrored](https://teapawt.org/lansenai/status/2120749923369173112) starts from one image, retains design details, specifies camera and effects by shot and directs sound. [A separate two-character prompt](https://xitter.cf/lansenai/status/2117288788368277591) gives the opponents contrasting movement and environmental effects. [Other public posts](https://tomelook.com/lansenai) mention GPT-6.3 Astra and Higgsfield Kling 4.5. These disclosures do not establish the main reel’s full pipeline, take count, voice source or amount of editing.
+
+## Production references
+
+- [Naoko Yamada on A Silent Voice](https://www.heyuguys.com/naoko-yamada-a-silent-voice-interview/) connects body language and camera choices with how a scene feels. [Yamada and composer Kensuke Ushio](https://autumn-wright.com/the-transcripts-naoko-yamada-and-kensuke-ushio/) discuss building performance, image and sound. [GKIDS with Hiroshi Takiguchi](https://gkids.com/2020/09/18/worldbuilding-in-weathering-with-you-with-hiroshi-takiguchi/) offers background art context.
+- [Frame.io on action editing](https://blog.frame.io/2019/01/31/editing-action-scenes/) and [the 180-degree rule](https://blog.frame.io/2016/08/01/180-degree-rule-and-when-to-break-it/) cover orientation and cutting. [Animation Mentor on body mechanics](https://www.animationmentor.com/blog/animation-tips-tricks-what-makes-or-breaks-a-good-body-mechanics-shot/) and [Adobe on animation principles](https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html) inform the weight and timing exercises.
+- [Netflix animation and anime dubbing guidance](https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258372720147-Dubbing-Creative-Guidelines-Animation-Anime) covers performance and sync. [Brad Meyer on combat audio](https://bradleymeyer.com/wp-core/2022/09/10/test-3/) gives a material-specific sound design example from games.
+
+## Deployment example
+
+[Higgsfield’s Kling 4.5 guide](https://higgsfield.ai/blog/kling-4-5-on-higgsfield) says frame-based clips follow image shape and describes draft and final output. [Its Kling help](https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-kling) covers audio. The connector inspected for this study listed separate frame and image-reference paths. The guide, connector and live website can differ. Check the exact interface at use time. No tool option guarantees a particular drawing, voice or motion.
