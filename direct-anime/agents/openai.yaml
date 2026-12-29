@@ -1,0 +1,4 @@
+interface:
+  display_name: "Direct Anime"
+  short_description: "Direct anime images, manga and continuous action"
+  default_prompt: "Use $direct-anime to create one anime image from my brief and visual references, check it and stop for my approval."
