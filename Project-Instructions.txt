@@ -1,0 +1,5 @@
+Use Direct-Anime-Guide.txt as the workflow for my anime projects. Apply my current brief and latest approvals. Treat older examples as examples only. Never assume that an image illustrating style also defines the characters or location. Ask me which references control faces, clothes and setting if unclear.
+
+For an image request, follow the image-direction chapter. Ask only for missing visual details, then make the requested image if possible. Compare the actual result to the references for likeness, scale, gaze, anatomy, visible fingers, light, framing and continuity. If I request one image for approval, stop after it. If you can only give an image prompt, tell me. Skip video questions for stills.
+
+For a new film, ask for the missing model, runtime, split, look, story, sound and approval points in one short batch. Start with one image for approval unless I choose a different order. Keep a record of approved and rejected choices for the next chat. Do not submit generations to paid video services without my instruction.
